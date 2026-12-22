@@ -1,0 +1,25 @@
+# SCCM 2022 (2nd SCCM), held with FCCM 2022
+# source: https://sccm-workshop.github.io/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Dustin Richmond {Dustin Richmond Dblpbdgxdifa} [organizer]; Jeff Goeders {Jeff Goeders Dblpgfxbahhd} [organizer]; Ryan Kastner {Ryan Kastner Dblpbfxdcdb} [organizer]; Mirjana Stojilović {Mirjana Stojilović Dblpgixbbbfg} [organizer]
+@session Session A: Trusted Microelectronics | 
+@keynote Mini-keynote: Trusted Microelectronics | Christof Paar {Christof Paar Dblppxchristofpaar}
+@talk Cryptographic Agility in Future-Proof Coprocessors | Nele Mentens {Nele Mentens Dblpcdxdiha}
+@talk Ensuring Information Flow Isolation in High Performance Computer Systems | Jason Oberg {Jason Oberg Dblpgcxcaai}
+@talk Full-Lifecycle Assurance of FPGA Applications | Christopher Clark {Christopher Clark Dblpcaxccdh}
+@talk Security of HLS-based AI Accelerators in Cloud FPGAs | Jakub Szefer {Jakub Szefer Dblpggxichh}
+@session Session B: Threats and Sidechannels | 
+@keynote Mini-keynote: Threats and Sidechannels | Dennis R. E. Gnad {Dennis R. E. Gnad Dblpbgbxabab}
+@talk Remote FPGA-Based Undervolting Attacks | Dina Mahmoud {Dina Mahmoud Dblpcebxajde}
+@talk At-tenant-uator: Isolating Power Side-Channels in Shared-FPGAs | Colin Drewes {Colin Drewes Dblpcigxbjeg}
+@talk Power Side Channel Attacks in Remote FPGAs | Russ Tessier {Russ Tessier Dblpcdxcdfd}
+@talk Cross-VM Information Leaks in FPGA-Accelerated Cloud Environments | Ilias Giechaskiel {Ilias Giechaskiel Dblpbhdxabbc}
+@talk On The Dark Side of FPGA as Machine Learning Accelerator | Xiaolin Xu {Xiaolin Xu Dblpbfxbaeayb}
+@session Session C: Integrity and Defenses | 
+@talk Securing Edge AI Devices Against Side-Channel Attacks with Hardware Masking | Aydin Aysu {Aydin Aysu Dblpdjxjaej}
+@talk Advanced EM & ML Techniques Toward Secure and Trusted Microelectronics | Debayan Das {Debayan Das Dblpbdixbahh}
+@talk Short Circuit Induced Aging on FPGAs | Hayden Cook {Hayden Cook Dblpchgxdjcf}
+@talk Flipping the Script: FPGAs Protecting ASICs | Matt French {Matt French Dblphjxcach}
+@talk System-Level Design of Secured Systems-on-Chips | Christophe Bobda {Christophe Bobda Dblpbxchristophebobda}

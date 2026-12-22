@@ -1,0 +1,21 @@
+# Settings of the SCCM atlas. Read by tools/build_atlas.py.
+id: sccm
+short: "SCCM"
+name: "Workshop on Security for Custom Computing Machines"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/SCCM_atlas
+site: https://atlas-science.github.io/SCCM_atlas/
+intro: >-
+  Every circle is a person who took part in SCCM, the Workshop on Security for Custom Computing Machines:
+  a workshop on the security of FPGAs and other custom chips: how secrets can leak from them, and how to protect them. It met with FCCM in 2019 and 2022 (online), with ISFPGA in 2023 and with FPL in 2025.
+  It has its own organizers. The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the talks come from the site of the workshop (https://sccm-workshop.github.io/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

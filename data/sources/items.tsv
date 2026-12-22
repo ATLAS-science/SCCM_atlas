@@ -1,0 +1,65 @@
+# One row per programme item of SCCM. Read by tools/import_items.py.
+year	kind	title	people	source
+2019	session	Organizers		https://sccm-workshop.github.io/
+2019	talk	Organizing committee	Dustin Richmond [organizer]#136/3850;Ryan Kastner [organizer]#15/3231	https://sccm-workshop.github.io/
+2019	session	Talks		https://sccm-workshop.github.io/
+2019	talk	Talk (the title is not on the page)	Matt French#79/2027;Josh Monson#65/7955	https://sccm-workshop.github.io/
+2019	talk	Deploying Sensors in the Datacenter	Dustin Richmond#136/3850	https://sccm-workshop.github.io/
+2019	talk	A Threat Model for Deploying Secure Hardware Elements on Untrusted FPGAs	David Kohlbrenner#131/5093	https://sccm-workshop.github.io/
+2019	talk	Assurance of Trusted 3rd-Party IP for Modern FPGAs	Jeff Goeders#65/10773	https://sccm-workshop.github.io/
+2019	talk	System-Level Design of Secure System on Chip	Christophe Bobda#b/ChristopheBobda	https://sccm-workshop.github.io/
+2019	talk	Quantifying System-Level Side-Channel Vulnerability	Alric Althoff#169/2344	https://sccm-workshop.github.io/
+2019	talk	Physical Side-Channels Beyond Cryptography: Searching a New Horizon for Hardware Security	Aydin Aysu#39/9049	https://sccm-workshop.github.io/
+2019	talk	Quantifying Arbitration Side Channels in FPGAs	Nestan Tsiskaridze#22/7407	https://sccm-workshop.github.io/
+2019	talk	Security Verification for Heterogeneous Systems	Ryan Kastner#15/3231	https://sccm-workshop.github.io/
+2019	talk	System-Level Security Verification Starts with the Hardware Root of Trust	Jonathan Valamehr#15/5188	https://sccm-workshop.github.io/
+2022	session	Organizers		https://sccm-workshop.github.io/
+2022	talk	Organizing committee	Dustin Richmond [organizer]#136/3850;Jeff Goeders [organizer]#65/10773;Ryan Kastner [organizer]#15/3231;Mirjana Stojilović [organizer]#68/11156	https://sccm-workshop.github.io/
+2022	session	Session A: Trusted Microelectronics		https://sccm-workshop.github.io/
+2022	keynote	Mini-keynote: Trusted Microelectronics	Christof Paar#p/ChristofPaar	https://sccm-workshop.github.io/
+2022	talk	Cryptographic Agility in Future-Proof Coprocessors	Nele Mentens#23/3870	https://sccm-workshop.github.io/
+2022	talk	Ensuring Information Flow Isolation in High Performance Computer Systems	Jason Oberg#62/2008	https://sccm-workshop.github.io/
+2022	talk	Full-Lifecycle Assurance of FPGA Applications	Christopher Clark#20/2237	https://sccm-workshop.github.io/
+2022	talk	Security of HLS-based AI Accelerators in Cloud FPGAs	Jakub Szefer#66/8277	https://sccm-workshop.github.io/
+2022	session	Session B: Threats and Sidechannels		https://sccm-workshop.github.io/
+2022	keynote	Mini-keynote: Threats and Sidechannels	Dennis R. E. Gnad#161/0101	https://sccm-workshop.github.io/
+2022	talk	Remote FPGA-Based Undervolting Attacks	Dina Mahmoud#241/0934	https://sccm-workshop.github.io/
+2022	talk	At-tenant-uator: Isolating Power Side-Channels in Shared-FPGAs	Colin Drewes#286/1946	https://sccm-workshop.github.io/
+2022	talk	Power Side Channel Attacks in Remote FPGAs	Russ Tessier#23/2353	https://sccm-workshop.github.io/
+2022	talk	Cross-VM Information Leaks in FPGA-Accelerated Cloud Environments	Ilias Giechaskiel#173/0112	https://sccm-workshop.github.io/
+2022	talk	On The Dark Side of FPGA as Machine Learning Accelerator	Xiaolin Xu#15/1040-1	https://sccm-workshop.github.io/
+2022	session	Session C: Integrity and Defenses		https://sccm-workshop.github.io/
+2022	talk	Securing Edge AI Devices Against Side-Channel Attacks with Hardware Masking	Aydin Aysu#39/9049	https://sccm-workshop.github.io/
+2022	talk	Advanced EM & ML Techniques Toward Secure and Trusted Microelectronics	Debayan Das#138/1077	https://sccm-workshop.github.io/
+2022	talk	Short Circuit Induced Aging on FPGAs	Hayden Cook#276/3925	https://sccm-workshop.github.io/
+2022	talk	Flipping the Script: FPGAs Protecting ASICs	Matt French#79/2027	https://sccm-workshop.github.io/
+2022	talk	System-Level Design of Secured Systems-on-Chips	Christophe Bobda#b/ChristopheBobda	https://sccm-workshop.github.io/
+2023	session	Organizers		https://sccm-workshop.github.io/
+2023	talk	Organizing committee	Dustin Richmond [organizer]#136/3850;Ryan Kastner [organizer]#15/3231;Jeff Goeders [organizer]#65/10773;Mirjana Stojilović [organizer]#68/11156	https://sccm-workshop.github.io/
+2023	session	Session A		https://sccm-workshop.github.io/
+2023	talk	Getting Logical Security Right for Modern FPGAs – A Battle with Complexity	Chandni Bhowmik#	https://sccm-workshop.github.io/
+2023	talk	On-Chip Impedance Sensing for System-Level Tamper Detection	Shahin Tajik#139/7378	https://sccm-workshop.github.io/
+2023	talk	Remote Power Attacks against Machine Learning Accelerators in Cloud FPGAs	Shanquan Tian#236/6854	https://sccm-workshop.github.io/
+2023	talk	Temperature Impact on Remote Power Side-Channel Attacks on Shared FPGAs	Ognjen Glamočanin#259/3909	https://sccm-workshop.github.io/
+2023	talk	Pentimento: Data Residue in Digital Hardware	Colin Drewes#286/1946	https://sccm-workshop.github.io/
+2023	talk	A Hardware/Software Framework for System-on-FPGA Security	Sujan Kumar Saha#23/7613	https://sccm-workshop.github.io/
+2023	session	Session B		https://sccm-workshop.github.io/
+2023	talk	Scalable Assurance via Verifiable Hardware-Software Contracts	Caroline Trippel#162/9999	https://sccm-workshop.github.io/
+2023	talk	Atoms and Bits of Edge Intelligence	Ali Keshavarzi#20/4113	https://sccm-workshop.github.io/
+2023	talk	Side-Channel Protected NNs Through Secure and Private Function Evaluation	Fatemeh Ganji#137/6331	https://sccm-workshop.github.io/
+2023	talk	Cloning the Unclonable: Physically Cloning an FPGA RO PUF	Hayden Cook#276/3925	https://sccm-workshop.github.io/
+2023	talk	Revisiting RAM-Jam in the Face of Fault-Tolerant FSM Design and Layout	Domenic Forte#02/8217	https://sccm-workshop.github.io/
+2025	session	Organizers		https://sccm-workshop.github.io/
+2025	talk	Organizing committee	Mirjana Stojilović [organizer]#68/11156;Jeff Goeders [organizer]#65/10773	https://sccm-workshop.github.io/
+2025	session	Mini-keynotes		https://sccm-workshop.github.io/
+2025	keynote	Securing Custom Computing Devices: Observations from the Lab and the Market	Jonathan Graf#15/2868	https://sccm-workshop.github.io/
+2025	keynote	Understanding and Exploiting FPGA SoC Components to Compromise System Secrets	Trevor E. Carlson#37/10441	https://sccm-workshop.github.io/
+2025	keynote	A Fine-Grained Dynamic Partitioning Against Cache-Based Timing Attacks via Cache Locking	Guy Gogniat#96/7029	https://sccm-workshop.github.io/
+2025	keynote	Differential Fault Attack on PQC (Dilithium) Implementation for Key Recovery	Durga Lakshmi-Ramachandran#371/4981	https://sccm-workshop.github.io/
+2025	session	Short talks		https://sccm-workshop.github.io/
+2025	talk	CHEQ: Towards Enabling Circuit Integrity Checking in Quantum Controllers	Barbora Hrda#310/0164	https://sccm-workshop.github.io/
+2025	talk	Physical Side-Channel Attacks on Neural Networks Implementations	Zhuoran Liu#	https://sccm-workshop.github.io/
+2025	talk	Automated Generation and Evaluation of Masked Hardware	Nicolai Müller#294/0676	https://sccm-workshop.github.io/
+2025	talk	Challenges in Sustainable Security	Francesco Regazzoni#31/1489-1	https://sccm-workshop.github.io/
+2025	talk	Towards Smarter Vehicular Network Interfaces for The Software-Defined Vehicles Era	Shreejith Shanker#126/8221	https://sccm-workshop.github.io/
+2025	talk	FPGA Attestation Through Readback	Jo Vliegen#35/8122	https://sccm-workshop.github.io/

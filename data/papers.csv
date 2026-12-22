@@ -1,0 +1,64 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,session,Organizers,,,,sccm2019.txt
+1,2019,talk,Organizing committee,Dustin Richmond (organizer); Ryan Kastner (organizer),Organizers,,sccm2019.txt
+1,2019,session,Talks,,,,sccm2019.txt
+1,2019,talk,Talk (the title is not on the page),Matt French; Josh Monson,Talks,,sccm2019.txt
+1,2019,talk,Deploying Sensors in the Datacenter,Dustin Richmond,Talks,,sccm2019.txt
+1,2019,talk,A Threat Model for Deploying Secure Hardware Elements on Untrusted FPGAs,David Kohlbrenner,Talks,,sccm2019.txt
+1,2019,talk,Assurance of Trusted 3rd-Party IP for Modern FPGAs,Jeff Goeders,Talks,,sccm2019.txt
+1,2019,talk,System-Level Design of Secure System on Chip,Christophe Bobda,Talks,,sccm2019.txt
+1,2019,talk,Quantifying System-Level Side-Channel Vulnerability,Alric Althoff,Talks,,sccm2019.txt
+1,2019,talk,Physical Side-Channels Beyond Cryptography: Searching a New Horizon for Hardware Security,Aydin Aysu,Talks,,sccm2019.txt
+1,2019,talk,Quantifying Arbitration Side Channels in FPGAs,Nestan Tsiskaridze,Talks,,sccm2019.txt
+1,2019,talk,Security Verification for Heterogeneous Systems,Ryan Kastner,Talks,,sccm2019.txt
+1,2019,talk,System-Level Security Verification Starts with the Hardware Root of Trust,Jonathan Valamehr,Talks,,sccm2019.txt
+2,2022,session,Organizers,,,,sccm2022.txt
+2,2022,talk,Organizing committee,Dustin Richmond (organizer); Jeff Goeders (organizer); Ryan Kastner (organizer); Mirjana Stojilović (organizer),Organizers,,sccm2022.txt
+2,2022,session,Session A: Trusted Microelectronics,,,,sccm2022.txt
+2,2022,keynote,Mini-keynote: Trusted Microelectronics,Christof Paar,Session A: Trusted Microelectronics,,sccm2022.txt
+2,2022,talk,Cryptographic Agility in Future-Proof Coprocessors,Nele Mentens,Session A: Trusted Microelectronics,,sccm2022.txt
+2,2022,talk,Ensuring Information Flow Isolation in High Performance Computer Systems,Jason Oberg,Session A: Trusted Microelectronics,,sccm2022.txt
+2,2022,talk,Full-Lifecycle Assurance of FPGA Applications,Christopher Clark,Session A: Trusted Microelectronics,,sccm2022.txt
+2,2022,talk,Security of HLS-based AI Accelerators in Cloud FPGAs,Jakub Szefer,Session A: Trusted Microelectronics,,sccm2022.txt
+2,2022,session,Session B: Threats and Sidechannels,,,,sccm2022.txt
+2,2022,keynote,Mini-keynote: Threats and Sidechannels,Dennis R. E. Gnad,Session B: Threats and Sidechannels,,sccm2022.txt
+2,2022,talk,Remote FPGA-Based Undervolting Attacks,Dina Mahmoud,Session B: Threats and Sidechannels,,sccm2022.txt
+2,2022,talk,At-tenant-uator: Isolating Power Side-Channels in Shared-FPGAs,Colin Drewes,Session B: Threats and Sidechannels,,sccm2022.txt
+2,2022,talk,Power Side Channel Attacks in Remote FPGAs,Russ Tessier,Session B: Threats and Sidechannels,,sccm2022.txt
+2,2022,talk,Cross-VM Information Leaks in FPGA-Accelerated Cloud Environments,Ilias Giechaskiel,Session B: Threats and Sidechannels,,sccm2022.txt
+2,2022,talk,On The Dark Side of FPGA as Machine Learning Accelerator,Xiaolin Xu,Session B: Threats and Sidechannels,,sccm2022.txt
+2,2022,session,Session C: Integrity and Defenses,,,,sccm2022.txt
+2,2022,talk,Securing Edge AI Devices Against Side-Channel Attacks with Hardware Masking,Aydin Aysu,Session C: Integrity and Defenses,,sccm2022.txt
+2,2022,talk,Advanced EM & ML Techniques Toward Secure and Trusted Microelectronics,Debayan Das,Session C: Integrity and Defenses,,sccm2022.txt
+2,2022,talk,Short Circuit Induced Aging on FPGAs,Hayden Cook,Session C: Integrity and Defenses,,sccm2022.txt
+2,2022,talk,Flipping the Script: FPGAs Protecting ASICs,Matt French,Session C: Integrity and Defenses,,sccm2022.txt
+2,2022,talk,System-Level Design of Secured Systems-on-Chips,Christophe Bobda,Session C: Integrity and Defenses,,sccm2022.txt
+3,2023,session,Organizers,,,,sccm2023.txt
+3,2023,talk,Organizing committee,Dustin Richmond (organizer); Ryan Kastner (organizer); Jeff Goeders (organizer); Mirjana Stojilović (organizer),Organizers,,sccm2023.txt
+3,2023,session,Session A,,,,sccm2023.txt
+3,2023,talk,Getting Logical Security Right for Modern FPGAs – A Battle with Complexity,Chandni Bhowmik,Session A,,sccm2023.txt
+3,2023,talk,On-Chip Impedance Sensing for System-Level Tamper Detection,Shahin Tajik,Session A,,sccm2023.txt
+3,2023,talk,Remote Power Attacks against Machine Learning Accelerators in Cloud FPGAs,Shanquan Tian,Session A,,sccm2023.txt
+3,2023,talk,Temperature Impact on Remote Power Side-Channel Attacks on Shared FPGAs,Ognjen Glamočanin,Session A,,sccm2023.txt
+3,2023,talk,Pentimento: Data Residue in Digital Hardware,Colin Drewes,Session A,,sccm2023.txt
+3,2023,talk,A Hardware/Software Framework for System-on-FPGA Security,Sujan Kumar Saha,Session A,,sccm2023.txt
+3,2023,session,Session B,,,,sccm2023.txt
+3,2023,talk,Scalable Assurance via Verifiable Hardware-Software Contracts,Caroline Trippel,Session B,,sccm2023.txt
+3,2023,talk,Atoms and Bits of Edge Intelligence,Ali Keshavarzi,Session B,,sccm2023.txt
+3,2023,talk,Side-Channel Protected NNs Through Secure and Private Function Evaluation,Fatemeh Ganji,Session B,,sccm2023.txt
+3,2023,talk,Cloning the Unclonable: Physically Cloning an FPGA RO PUF,Hayden Cook,Session B,,sccm2023.txt
+3,2023,talk,Revisiting RAM-Jam in the Face of Fault-Tolerant FSM Design and Layout,Domenic Forte,Session B,,sccm2023.txt
+4,2025,session,Organizers,,,,sccm2025.txt
+4,2025,talk,Organizing committee,Mirjana Stojilović (organizer); Jeff Goeders (organizer),Organizers,,sccm2025.txt
+4,2025,session,Mini-keynotes,,,,sccm2025.txt
+4,2025,keynote,Securing Custom Computing Devices: Observations from the Lab and the Market,Jonathan Graf,Mini-keynotes,,sccm2025.txt
+4,2025,keynote,Understanding and Exploiting FPGA SoC Components to Compromise System Secrets,Trevor E. Carlson,Mini-keynotes,,sccm2025.txt
+4,2025,keynote,A Fine-Grained Dynamic Partitioning Against Cache-Based Timing Attacks via Cache Locking,Guy Gogniat,Mini-keynotes,,sccm2025.txt
+4,2025,keynote,Differential Fault Attack on PQC (Dilithium) Implementation for Key Recovery,Durga Lakshmi-Ramachandran,Mini-keynotes,,sccm2025.txt
+4,2025,session,Short talks,,,,sccm2025.txt
+4,2025,talk,CHEQ: Towards Enabling Circuit Integrity Checking in Quantum Controllers,Barbora Hrda,Short talks,,sccm2025.txt
+4,2025,talk,Physical Side-Channel Attacks on Neural Networks Implementations,Zhuoran Liu,Short talks,,sccm2025.txt
+4,2025,talk,Automated Generation and Evaluation of Masked Hardware,Nicolai Müller,Short talks,,sccm2025.txt
+4,2025,talk,Challenges in Sustainable Security,Francesco Regazzoni,Short talks,,sccm2025.txt
+4,2025,talk,Towards Smarter Vehicular Network Interfaces for The Software-Defined Vehicles Era,Shreejith Shanker,Short talks,,sccm2025.txt
+4,2025,talk,FPGA Attestation Through Readback,Jo Vliegen,Short talks,,sccm2025.txt

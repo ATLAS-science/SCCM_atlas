@@ -1,0 +1,6 @@
+# One row per edition of SCCM. Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2019	1	fccm	May 1, 2019	San Diego, CA, USA	https://sccm-workshop.github.io/
+2	2022	2	fccm	May 18, 2022	online	https://sccm-workshop.github.io/
+3	2023	3	isfpga	February 12, 2023	Monterey, CA, USA	https://sccm-workshop.github.io/
+4	2025	4	fpl	September 2, 2025	Leiden, Netherlands	https://sccm-workshop.github.io/

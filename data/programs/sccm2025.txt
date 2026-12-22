@@ -1,0 +1,18 @@
+# SCCM 2025 (4th SCCM), held with FPL 2025
+# source: https://sccm-workshop.github.io/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Mirjana Stojilović {Mirjana Stojilović Dblpgixbbbfg} [organizer]; Jeff Goeders {Jeff Goeders Dblpgfxbahhd} [organizer]
+@session Mini-keynotes | 
+@keynote Securing Custom Computing Devices: Observations from the Lab and the Market | Jonathan Graf {Jonathan Graf Dblpbfxcigi}
+@keynote Understanding and Exploiting FPGA SoC Components to Compromise System Secrets | Trevor E. Carlson {Trevor E. Carlson Dblpdhxbaeeb}
+@keynote A Fine-Grained Dynamic Partitioning Against Cache-Based Timing Attacks via Cache Locking | Guy Gogniat {Guy Gogniat Dblpjgxhacj}
+@keynote Differential Fault Attack on PQC (Dilithium) Implementation for Key Recovery | Durga Lakshmi-Ramachandran {Durga Lakshmi-Ramachandran Dblpdhbxejib}
+@session Short talks | 
+@talk CHEQ: Towards Enabling Circuit Integrity Checking in Quantum Controllers | Barbora Hrda {Barbora Hrda Dblpdbaxabge}
+@talk Physical Side-Channel Attacks on Neural Networks Implementations | Zhuoran Liu
+@talk Automated Generation and Evaluation of Masked Hardware | Nicolai Müller {Nicolai Müller Dblpcjexaghg}
+@talk Challenges in Sustainable Security | Francesco Regazzoni {Francesco Regazzoni Dblpdbxbeijyb}
+@talk Towards Smarter Vehicular Network Interfaces for The Software-Defined Vehicles Era | Shreejith Shanker {Shreejith Shanker Dblpbcgxiccb}
+@talk FPGA Attestation Through Readback | Jo Vliegen {Jo Vliegen Dblpdfxibcc}
